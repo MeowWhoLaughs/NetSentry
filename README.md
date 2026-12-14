@@ -1,4 +1,4 @@
-\ **NetSentry** - Network Reconnaissance Scanner
+**NetSentry** - Network Reconnaissance Scanner
 
 
 
@@ -10,7 +10,7 @@ The project demonstrates fundamental networking concepts, TCP connection handlin
 
 
 
-\## **Features**
+**Features**
 
 
 
@@ -53,8 +53,7 @@ The project demonstrates fundamental networking concepts, TCP connection handlin
 \- Git and GitHub
 
 
-
-\## Project Structure
+**Project Structure**
 
 
 
@@ -85,8 +84,7 @@ NetSentry/
 ```
 
 
-
-\## Installation
+**Installation**
 
 
 
@@ -256,7 +254,7 @@ python -m unittest discover -s tests -v
 
 
 
-\## Responsible Use
+**Responsible Use**
 
 
 
@@ -266,9 +264,6 @@ This tool is intended for educational purposes and authorized network security a
 
 Only scan computers and networks you own or have explicit permission to test.
 
-
-
-\## Author
 
 
 
