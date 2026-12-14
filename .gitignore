@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Ignore generated scan reports
+reports/*.json
+
+# Keep the reports folder in Git
+!reports/.gitkeep
