@@ -1,4 +1,4 @@
-\# NetSentry - Network Reconnaissance Scanner
+\ **NetSentry** - Network Reconnaissance Scanner
 
 
 
@@ -10,7 +10,7 @@ The project demonstrates fundamental networking concepts, TCP connection handlin
 
 
 
-\## Features
+\## **Features**
 
 
 
